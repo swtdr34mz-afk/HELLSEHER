@@ -1,6 +1,7 @@
 # Changes
 
 ## Unreleased
+<!-- no-announce -->
 - The first version of HELLSEHER, an equalizer that listens [major]
 - Forty bands watch each other: RECOVER lifts what is buried, TAME takes back what sticks out
 - A crystal ball shows what it hears and what it changes right now
